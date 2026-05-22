@@ -27,5 +27,5 @@ This project uses YOLOv8 and OpenCV to detect objects in real-time using a webca
 ## File Structure
 - yolov8_detection.py → main code file
 
-## 🙌 Author
+## Author
 - BALAVISHVA N
